@@ -1,0 +1,18 @@
+# PHP
+vendor/
+composer.phar
+composer.lock
+*.log
+
+# Session files
+sessions/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
